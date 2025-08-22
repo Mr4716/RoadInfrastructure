@@ -1,0 +1,15 @@
+[package]
+name = "MyAptosProject"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x4a1c43f1fd32d4157f6d917337d48b8e38fd4840d4f3ba9c9a80b26894d4c763"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
